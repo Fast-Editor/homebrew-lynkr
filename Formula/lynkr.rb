@@ -1,8 +1,8 @@
 class Lynkr < Formula
   desc "Self-hosted LLM gateway and tier-routing proxy for AI coding tools"
   homepage "https://github.com/Fast-Editor/Lynkr"
-  url "https://registry.npmjs.org/lynkr/-/lynkr-9.14.41.tgz"
-  sha256 "95263d19f7c3e3f6b2a1db30c98035b7e472b419040c820c22b92c0d65f33d3a"
+  url "https://registry.npmjs.org/lynkr/-/lynkr-9.14.42.tgz"
+  sha256 "533a25362e7c2ca106d7377d50761c50a299bf36fabba8483bee40df85d2d318"
   license "Apache-2.0"
 
   livecheck do
